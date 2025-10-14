@@ -1,0 +1,1785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink & Ivy | Premium Invitation Cards & Stationery</title>
+    <meta name="description" content="Ink & Ivy - Beautiful botanical-inspired invitation cards for weddings, birthdays, engagements, and special occasions. Custom designs with premium quality.">
+    <meta name="keywords" content="wedding invitations, birthday cards, engagement cards, friendship marriage cards, custom stationery, botanical designs">
+    <meta name="author" content="ATHIQUER RAHMAN - Ink & Ivy">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Ink & Ivy | Premium Invitation Cards & Stationery">
+    <meta property="og:description" content="Beautiful botanical-inspired invitation cards for weddings, birthdays, engagements, and special occasions. Custom designs with premium quality.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.instagram.com/ink_nd_ivy/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #2a5c4c;
+            --secondary-color: #8a9b6e;
+            --accent-color: #c97d60;
+            --light-color: #f5f5f0;
+            --dark-color: #1a1a1a;
+            --text-color: #333333;
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Raleway', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-color);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            letter-spacing: 1px;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2.5rem;
+        }
+        
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        
+        p {
+            margin-bottom: 1.5rem;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        
+        .btn:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .btn-small {
+            padding: 8px 20px;
+            font-size: 0.8rem;
+        }
+        
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(245, 245, 240, 0.95);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--accent-color);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 30px;
+        }
+        
+        .nav-links a {
+            font-weight: 500;
+            position: relative;
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(rgba(42, 92, 76, 0.7), rgba(42, 92, 76, 0.5)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%232a5c4c"/><path d="M0,0 L100,100 M100,0 L0,100" stroke="%238a9b6e" stroke-width="1"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeInUp 1s ease 0.5s forwards;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeInUp 1s ease 1s forwards;
+        }
+        
+        .hero .btn {
+            opacity: 0;
+            animation: fadeInUp 1s ease 1.5s forwards;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 100px 0;
+            background-color: white;
+        }
+        
+        .about-container {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .owner-info {
+            background-color: var(--light-color);
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 25px;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .owner-name {
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        
+        .owner-title {
+            color: var(--accent-color);
+            font-style: italic;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Card Categories Section */
+        .card-categories {
+            padding: 100px 0;
+            background-color: var(--light-color);
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-header h2 {
+            margin-bottom: 1rem;
+        }
+        
+        .section-header h2:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .category-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: var(--transition);
+            text-align: center;
+            padding: 40px 25px;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .category-icon {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .wedding { color: #d4af37; }
+        .birthday { color: #e91e63; }
+        .engagement { color: #9c27b0; }
+        .friendship { color: #2196f3; }
+        
+        /* Featured Cards Section */
+        .featured-cards {
+            padding: 100px 0;
+            background-color: white;
+        }
+        
+        .cards-filter {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .filter-btn {
+            padding: 8px 20px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+        
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+        
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .card-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: var(--transition);
+        }
+        
+        .card-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .card-image {
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .card-item:hover .card-image img {
+            transform: scale(1.1);
+        }
+        
+        .card-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--accent-color);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card-content h3 {
+            margin-bottom: 10px;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+        
+        .card-price {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+        
+        .card-features {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        
+        .card-features li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .card-features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+        
+        .card-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .card-actions .btn {
+            flex: 1;
+            text-align: center;
+            padding: 10px 15px;
+            font-size: 0.85rem;
+        }
+        
+        /* Custom Design Section */
+        .custom-design {
+            padding: 100px 0;
+            background-color: var(--light-color);
+        }
+        
+        .custom-container {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .custom-text {
+            flex: 1;
+        }
+        
+        .custom-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .custom-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+        
+        .custom-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Order Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .modal-content {
+            background: white;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 600px;
+            padding: 40px;
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-color);
+        }
+        
+        .order-form .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .order-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .order-form input,
+        .order-form textarea,
+        .order-form select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Raleway', sans-serif;
+            transition: var(--transition);
+        }
+        
+        .order-form input:focus,
+        .order-form textarea:focus,
+        .order-form select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+        
+        .form-row {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .form-row .form-group {
+            flex: 1;
+        }
+        
+        .order-summary {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        
+        .summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        
+        .summary-total {
+            font-weight: 600;
+            font-size: 1.2rem;
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+            margin-top: 10px;
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            padding: 100px 0;
+            background-color: white;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        
+        .testimonial-card:before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--secondary-color);
+            opacity: 0.2;
+            font-family: Georgia, serif;
+        }
+        
+        .testimonial-text {
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 100px 0;
+            background-color: var(--light-color);
+        }
+        
+        .contact-container {
+            display: flex;
+            gap: 50px;
+        }
+        
+        .contact-info {
+            flex: 1;
+        }
+        
+        .contact-details {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .contact-form {
+            flex: 1;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Raleway', sans-serif;
+            transition: var(--transition);
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+        
+        .social-link:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-col {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .footer-col h3 {
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-col h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--accent-color);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-color);
+            padding-left: 5px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 1200px) {
+            .cards-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+        }
+        
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .about-container,
+            .custom-container,
+            .contact-container {
+                flex-direction: column;
+            }
+            
+            .about-image,
+            .custom-image {
+                order: -1;
+            }
+            
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+            
+            .cards-grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--light-color);
+                flex-direction: column;
+                align-items: center;
+                padding: 20px 0;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                transform: translateY(-150%);
+                transition: var(--transition);
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .card-actions {
+                flex-direction: column;
+            }
+            
+            .cards-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .categories-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .categories-grid,
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .modal-content {
+                padding: 25px;
+            }
+            
+            .cards-filter {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .filter-btn {
+                width: 100%;
+                max-width: 200px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+            
+            .card-image {
+                height: 180px;
+            }
+        }
+        
+        @media (max-width: 400px) {
+            .container {
+                width: 95%;
+                padding: 0 10px;
+            }
+            
+            .card-content {
+                padding: 15px;
+            }
+            
+            .card-actions .btn {
+                font-size: 0.75rem;
+                padding: 8px 10px;
+            }
+            
+            .modal-content {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Ink<span>&</span>Ivy</a>
+            <div class="mobile-menu">☰</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#categories">Card Types</a></li>
+                <li><a href="#featured">Our Products</a></li>
+                <li><a href="#custom">Custom Design</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Beautiful Invitations for Life's Special Moments</h1>
+            <p>Ink & Ivy creates exquisite botanical-inspired cards for weddings, birthdays, engagements, and all your celebrations. Each design tells a story, crafted with attention to detail and premium materials.</p>
+            <a href="#featured" class="btn">Explore Our Cards</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2>Our Story</h2>
+                <p>Ink & Ivy was founded by <strong>ATHIQUER RAHMAN</strong> with a vision to bring artistry and elegance to life's most precious moments. Based in the heart of <strong>MELVISHARAM</strong>, our studio specializes in creating beautiful, nature-inspired invitation cards that capture the essence of your celebrations.</p>
+                <p>Our passion for botanical designs and attention to detail sets us apart. Each card is thoughtfully crafted to reflect the unique beauty of nature while honoring the individuality of our clients.</p>
+                <p>With a commitment to quality, creativity, and customer satisfaction, we create invitations that you'll be proud to send and your guests will cherish.</p>
+                
+                <div class="owner-info">
+                    <div class="owner-name">ATHIQUER RAHMAN</div>
+                    <div class="owner-title">Founder & Creative Director</div>
+                    <p>With years of experience in design and a passion for botanical art, ATHIQUER leads our team in creating exceptional invitation experiences for clients across India.</p>
+                </div>
+                
+                <a href="#contact" class="btn">Book a Consultation</a>
+            </div>
+            <div class="about-image">
+                <div style="width:100%;height:400px;background:linear-gradient(45deg, var(--primary-color), var(--secondary-color));display:flex;align-items:center;justify-content:center;color:white;font-size:1.5rem;padding:20px;text-align:center;">
+                    Ink & Ivy Studio<br>MELVISHARAM
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Card Categories Section -->
+    <section class="card-categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Card Collections</h2>
+                <p>Find the perfect invitation for every occasion</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <span class="category-icon wedding">💍</span>
+                    <h3>Wedding Cards</h3>
+                    <p>Elegant invitations for your special day with customizable designs and premium finishes.</p>
+                    <a href="#featured" class="btn btn-secondary btn-small" style="margin-top: 15px;">View Collection</a>
+                </div>
+                
+                <div class="category-card">
+                    <span class="category-icon birthday">🎂</span>
+                    <h3>Birthday Cards</h3>
+                    <p>Fun and festive invitations for birthdays of all ages, from sweet sixteen to milestone celebrations.</p>
+                    <a href="#featured" class="btn btn-secondary btn-small" style="margin-top: 15px;">View Collection</a>
+                </div>
+                
+                <div class="category-card">
+                    <span class="category-icon engagement">💎</span>
+                    <h3>Engagement Cards</h3>
+                    <p>Announce your exciting news with beautifully designed engagement party invitations.</p>
+                    <a href="#featured" class="btn btn-secondary btn-small" style="margin-top: 15px;">View Collection</a>
+                </div>
+                
+                <div class="category-card">
+                    <span class="category-icon friendship">👫</span>
+                    <h3>Friendship Marriage</h3>
+                    <p>Unique invitations for celebrating the union of friends with personalized touches.</p>
+                    <a href="#featured" class="btn btn-secondary btn-small" style="margin-top: 15px;">View Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Cards Section -->
+    <section class="featured-cards" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Invitation Products</h2>
+                <p>Browse our collection of 10 beautifully designed invitation cards</p>
+            </div>
+            
+            <div class="cards-filter">
+                <button class="filter-btn active" data-filter="all">All Cards</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="birthday">Birthday</button>
+                <button class="filter-btn" data-filter="engagement">Engagement</button>
+                <button class="filter-btn" data-filter="friendship">Friendship</button>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Product 1: Wedding Card -->
+                <div class="card-item" data-category="wedding">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #e8d8c3, #d4b996);display:flex;align-items:center;justify-content:center;color:#5a4a3a;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Botanical Elegance Wedding Suite
+                        </div>
+                        <div class="card-badge">Wedding</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Botanical Elegance</h3>
+                        <div class="card-price">$4.50 per set</div>
+                        <ul class="card-features">
+                            <li>Premium textured paper</li>
+                            <li>Foil stamping available</li>
+                            <li>Matching envelope included</li>
+                            <li>Custom text and colors</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Botanical Elegance" data-price="4.50" data-category="wedding">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2: Birthday Card -->
+                <div class="card-item" data-category="birthday">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #ffb6c1, #ff69b4);display:flex;align-items:center;justify-content:center;color:#8b0000;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Floral Celebration Birthday
+                        </div>
+                        <div class="card-badge">Birthday</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Floral Celebration</h3>
+                        <div class="card-price">$3.25 per card</div>
+                        <ul class="card-features">
+                            <li>Vibrant color options</li>
+                            <li>Personalized messages</li>
+                            <li>Envelope included</li>
+                            <li>Quick turnaround</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Floral Celebration" data-price="3.25" data-category="birthday">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3: Engagement Card -->
+                <div class="card-item" data-category="engagement">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #dda0dd, #ba55d3);display:flex;align-items:center;justify-content:center;color:#4b0082;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Blossom Promise Engagement
+                        </div>
+                        <div class="card-badge">Engagement</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Blossom Promise</h3>
+                        <div class="card-price">$3.75 per set</div>
+                        <ul class="card-features">
+                            <li>Elegant floral motifs</li>
+                            <li>Custom couple names</li>
+                            <li>Save the date cards</li>
+                            <li>RSVP cards included</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Blossom Promise" data-price="3.75" data-category="engagement">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4: Friendship Card -->
+                <div class="card-item" data-category="friendship">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #87ceeb, #1e90ff);display:flex;align-items:center;justify-content:center;color:#000080;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Friendship Blossoms Union
+                        </div>
+                        <div class="card-badge">Friendship</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Friendship Blossoms</h3>
+                        <div class="card-price">$3.50 per set</div>
+                        <ul class="card-features">
+                            <li>Celebrate friendship unions</li>
+                            <li>Customizable elements</li>
+                            <li>Matching thank you cards</li>
+                            <li>Fast production</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Friendship Blossoms" data-price="3.50" data-category="friendship">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5: Wedding Card -->
+                <div class="card-item" data-category="wedding">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #2a5c4c, #8a9b6e);display:flex;align-items:center;justify-content:center;color:white;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Forest Whimsy Wedding
+                        </div>
+                        <div class="card-badge">Wedding</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Forest Whimsy</h3>
+                        <div class="card-price">$5.25 per set</div>
+                        <ul class="card-features">
+                            <li>Luxury cardstock</li>
+                            <li>Embossed details</li>
+                            <li>Full suite available</li>
+                            <li>Custom illustrations</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Forest Whimsy" data-price="5.25" data-category="wedding">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6: Birthday Card -->
+                <div class="card-item" data-category="birthday">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #98fb98, #32cd32);display:flex;align-items:center;justify-content:center;color:#006400;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Garden Party Birthday
+                        </div>
+                        <div class="card-badge">Birthday</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Garden Party</h3>
+                        <div class="card-price">$3.00 per card</div>
+                        <ul class="card-features">
+                            <li>Perfect for outdoor events</li>
+                            <li>Bright, cheerful design</li>
+                            <li>Optional matching napkins</li>
+                            <li>Budget-friendly option</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Garden Party" data-price="3.00" data-category="birthday">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 7: Engagement Card -->
+                <div class="card-item" data-category="engagement">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #f0e68c, #daa520);display:flex;align-items:center;justify-content:center;color:#8b4513;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Golden Leaves Engagement
+                        </div>
+                        <div class="card-badge">Engagement</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Golden Leaves</h3>
+                        <div class="card-price">$4.25 per set</div>
+                        <ul class="card-features">
+                            <li>Gold foil accents</li>
+                            <li>Luxury paper quality</li>
+                            <li>Custom monogram</li>
+                            <li>Elegant typography</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Golden Leaves" data-price="4.25" data-category="engagement">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 8: Friendship Card -->
+                <div class="card-item" data-category="friendship">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #ffb6c1, #ffc0cb);display:flex;align-items:center;justify-content:center;color:#8b0000;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Blossom Friendship Union
+                        </div>
+                        <div class="card-badge">Friendship</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Blossom Friendship</h3>
+                        <div class="card-price">$3.75 per set</div>
+                        <ul class="card-features">
+                            <li>Soft pastel colors</li>
+                            <li>Delicate floral patterns</li>
+                            <li>Personalized names</li>
+                            <li>Quick delivery</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Blossom Friendship" data-price="3.75" data-category="friendship">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 9: Wedding Card -->
+                <div class="card-item" data-category="wedding">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #f5f5dc, #deb887);display:flex;align-items:center;justify-content:center;color:#8b4513;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Vintage Rose Wedding
+                        </div>
+                        <div class="card-badge">Wedding</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Vintage Rose</h3>
+                        <div class="card-price">$4.75 per set</div>
+                        <ul class="card-features">
+                            <li>Vintage-inspired design</li>
+                            <li>Elegant rose motifs</li>
+                            <li>Antique paper texture</li>
+                            <li>Custom wording</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Vintage Rose" data-price="4.75" data-category="wedding">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 10: Birthday Card -->
+                <div class="card-item" data-category="birthday">
+                    <div class="card-image">
+                        <div style="width:100%;height:100%;background:linear-gradient(45deg, #e6e6fa, #d8bfd8);display:flex;align-items:center;justify-content:center;color:#4b0082;font-size:1.1rem;font-weight:500;padding:10px;text-align:center;">
+                            Lavender Dreams Birthday
+                        </div>
+                        <div class="card-badge">Birthday</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Lavender Dreams</h3>
+                        <div class="card-price">$3.50 per card</div>
+                        <ul class="card-features">
+                            <li>Soothing lavender theme</li>
+                            <li>Elegant minimalist design</li>
+                            <li>Premium paper quality</li>
+                            <li>Fast shipping available</li>
+                        </ul>
+                        <div class="card-actions">
+                            <button class="btn order-btn" data-card="Lavender Dreams" data-price="3.50" data-category="birthday">Order Now</button>
+                            <button class="btn btn-secondary btn-small">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Design Section -->
+    <section class="custom-design" id="custom">
+        <div class="container custom-container">
+            <div class="custom-text">
+                <h2>Custom Card Design</h2>
+                <p>Can't find exactly what you're looking for? Our design team, led by <strong>ATHIQUER RAHMAN</strong>, can create a completely custom invitation suite tailored to your specific vision and needs.</p>
+                <p>Whether you want to incorporate specific colors, themes, or personal elements, we'll work with you to bring your dream invitation to life.</p>
+                <p>Our custom design process includes:</p>
+                <ul class="card-features">
+                    <li>One-on-one consultation with our designers</li>
+                    <li>Multiple design concepts to choose from</li>
+                    <li>Unlimited revisions until you're completely satisfied</li>
+                    <li>Premium materials and printing techniques</li>
+                    <li>Matching accessories (menus, programs, thank you cards)</li>
+                </ul>
+                <a href="#contact" class="btn">Start Your Custom Design</a>
+            </div>
+            <div class="custom-image">
+                <div style="width:100%;height:400px;background:linear-gradient(45deg, var(--primary-color), var(--secondary-color));display:flex;align-items:center;justify-content:center;color:white;font-size:1.5rem;padding:20px;text-align:center;">
+                    Custom Design Process<br>by ATHIQUER RAHMAN
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Don't just take our word for it - hear from our happy customers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The wedding invitations from Ink & Ivy were absolutely stunning! We received so many compliments from our guests. The botanical design was exactly what we envisioned for our garden wedding. ATHIQUER was incredibly helpful throughout the process."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SJ</div>
+                        <div>
+                            <strong>Sarah Johnson</strong>
+                            <div>Wedding Client</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "I ordered birthday invitations for my daughter's sweet sixteen party. The cards were beautiful and arrived sooner than expected. The quality was exceptional and the price was very reasonable. Highly recommend ATHIQUER and his team!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div>
+                            <strong>Michael Roberts</strong>
+                            <div>Birthday Client</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "We used Ink & Ivy for our engagement party invitations and couldn't be happier. The custom design process was smooth, and the final product exceeded our expectations. ATHIQUER's attention to detail is remarkable. Highly recommend!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AL</div>
+                        <div>
+                            <strong>Amanda Lee</strong>
+                            <div>Engagement Client</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Order Invitation Cards</h2>
+            <div class="order-summary">
+                <div class="summary-item">
+                    <span>Product:</span>
+                    <span id="summary-product">Botanical Elegance</span>
+                </div>
+                <div class="summary-item">
+                    <span>Category:</span>
+                    <span id="summary-category">Wedding</span>
+                </div>
+                <div class="summary-item">
+                    <span>Price per set:</span>
+                    <span id="summary-price">$4.50</span>
+                </div>
+                <div class="summary-item">
+                    <span>Quantity:</span>
+                    <span id="summary-quantity">50</span>
+                </div>
+                <div class="summary-item summary-total">
+                    <span>Total:</span>
+                    <span id="summary-total">$225.00</span>
+                </div>
+            </div>
+            
+            <form class="order-form" id="orderForm">
+                <div class="form-group">
+                    <label for="card-design">Card Design</label>
+                    <select id="card-design" name="card-design" required>
+                        <option value="Botanical Elegance">Botanical Elegance - $4.50/set</option>
+                        <option value="Forest Whimsy">Forest Whimsy - $5.25/set</option>
+                        <option value="Vintage Rose">Vintage Rose - $4.75/set</option>
+                        <option value="Floral Celebration">Floral Celebration - $3.25/card</option>
+                        <option value="Garden Party">Garden Party - $3.00/card</option>
+                        <option value="Lavender Dreams">Lavender Dreams - $3.50/card</option>
+                        <option value="Blossom Promise">Blossom Promise - $3.75/set</option>
+                        <option value="Golden Leaves">Golden Leaves - $4.25/set</option>
+                        <option value="Friendship Blossoms">Friendship Blossoms - $3.50/set</option>
+                        <option value="Blossom Friendship">Blossom Friendship - $3.75/set</option>
+                    </select>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="quantity">Quantity</label>
+                        <input type="number" id="quantity" name="quantity" min="10" value="50" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="paper-type">Paper Type</label>
+                        <select id="paper-type" name="paper-type" required>
+                            <option value="standard">Standard Premium</option>
+                            <option value="recycled">Recycled Paper (+$0.25/set)</option>
+                            <option value="luxury">Luxury Cardstock (+$0.75/set)</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="special-requests">Special Requests</label>
+                    <textarea id="special-requests" name="special-requests" rows="3" placeholder="Any specific colors, text, or design modifications..."></textarea>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-date">Event Date</label>
+                        <input type="date" id="event-date" name="event-date" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">Shipping Address</label>
+                    <textarea id="address" name="address" rows="3" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%;">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <p>Have questions about our cards or ready to place a custom order? We'd love to hear from you. Visit our studio in <strong>MELVISHARAM</strong> or reach out to us through any of the methods below.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Visit Our Studio</strong><br>
+                            Ink & Ivy Invitations<br>
+                            MELVISHARAM, Tamil Nadu
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Call Us</strong><br>
+                            +91 98765 43210<br>
+                            Mon-Sat: 10AM - 7PM
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Email Us</strong><br>
+                            orders@inkandivy.com<br>
+                            athiquer@inkandivy.com
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">👤</div>
+                        <div>
+                            <strong>Owner</strong><br>
+                            ATHIQUER RAHMAN<br>
+                            Founder & Creative Director
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://www.instagram.com/ink_nd_ivy/" class="social-link" target="_blank" aria-label="Instagram">
+                        📷
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        📘
+                    </a>
+                    <a href="#" class="social-link" aria-label="Email">
+                        ✉️
+                    </a>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contact-name">Your Name</label>
+                        <input type="text" id="contact-name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-email">Email Address</label>
+                        <input type="email" id="contact-email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="card-type">Card Type Interested In</label>
+                        <select id="card-type" name="card-type">
+                            <option value="wedding">Wedding Cards</option>
+                            <option value="birthday">Birthday Cards</option>
+                            <option value="engagement">Engagement Cards</option>
+                            <option value="friendship">Friendship Marriage Cards</option>
+                            <option value="custom">Custom Design</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-message">Your Message</label>
+                        <textarea id="contact-message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Ink & Ivy</h3>
+                    <p>Creating beautiful, botanical-inspired invitation cards for all of life's special moments. Premium quality with personalized service by <strong>ATHIQUER RAHMAN</strong>.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#categories">Card Types</a></li>
+                        <li><a href="#featured">Our Products</a></li>
+                        <li><a href="#custom">Custom Design</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li>📍 MELVISHARAM, Tamil Nadu</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ orders@inkandivy.com</li>
+                        <li>👤 Owner: ATHIQUER RAHMAN</li>
+                        <li>🕒 Mon-Sat: 10AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Ink & Ivy. All rights reserved. | Owned by ATHIQUER RAHMAN | MELVISHARAM</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+        
+        // Header background on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(245, 245, 240, 0.98)';
+                header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            } else {
+                header.style.backgroundColor = 'rgba(245, 245, 240, 0.95)';
+                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)';
+            }
+        });
+        
+        // Card filtering functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const cardItems = document.querySelectorAll('.card-item');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+                
+                const filterValue = button.getAttribute('data-filter');
+                
+                cardItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Order Modal
+        const orderModal = document.getElementById('orderModal');
+        const orderButtons = document.querySelectorAll('.order-btn');
+        const closeModal = document.querySelector('.close-modal');
+        const cardDesignSelect = document.getElementById('card-design');
+        const quantityInput = document.getElementById('quantity');
+        const paperTypeSelect = document.getElementById('paper-type');
+        
+        // Order summary elements
+        const summaryProduct = document.getElementById('summary-product');
+        const summaryCategory = document.getElementById('summary-category');
+        const summaryPrice = document.getElementById('summary-price');
+        const summaryQuantity = document.getElementById('summary-quantity');
+        const summaryTotal = document.getElementById('summary-total');
+        
+        // Open modal when order button is clicked
+        orderButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const cardName = button.getAttribute('data-card');
+                const cardPrice = button.getAttribute('data-price');
+                const cardCategory = button.getAttribute('data-category');
+                
+                // Set initial values in modal
+                cardDesignSelect.value = cardName;
+                summaryProduct.textContent = cardName;
+                summaryCategory.textContent = cardCategory.charAt(0).toUpperCase() + cardCategory.slice(1);
+                summaryPrice.textContent = `$${cardPrice}`;
+                updateOrderSummary();
+                
+                // Show modal
+                orderModal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            });
+        });
+        
+        // Close modal
+        closeModal.addEventListener('click', () => {
+            orderModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === orderModal) {
+                orderModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+        
+        // Update order summary when inputs change
+        function updateOrderSummary() {
+            const selectedOption = cardDesignSelect.options[cardDesignSelect.selectedIndex];
+            const cardName = selectedOption.value;
+            const cardPriceText = selectedOption.text.split(' - ')[1];
+            const basePrice = parseFloat(cardPriceText.replace('$', '').replace('/set', '').replace('/card', ''));
+            
+            const quantity = parseInt(quantityInput.value);
+            const paperType = paperTypeSelect.value;
+            
+            // Calculate additional costs
+            let additionalCost = 0;
+            if (paperType === 'recycled') additionalCost = 0.25;
+            if (paperType === 'luxury') additionalCost = 0.75;
+            
+            const pricePerSet = basePrice + additionalCost;
+            const total = pricePerSet * quantity;
+            
+            // Update summary
+            summaryProduct.textContent = cardName;
+            summaryPrice.textContent = `$${pricePerSet.toFixed(2)}`;
+            summaryQuantity.textContent = quantity;
+            summaryTotal.textContent = `$${total.toFixed(2)}`;
+        }
+        
+        // Add event listeners for form changes
+        cardDesignSelect.addEventListener('change', updateOrderSummary);
+        quantityInput.addEventListener('input', updateOrderSummary);
+        paperTypeSelect.addEventListener('change', updateOrderSummary);
+        
+        // Form submission
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your order! ATHIQUER RAHMAN will contact you shortly to confirm details.');
+            orderModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            this.reset();
+            updateOrderSummary();
+        });
+        
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! ATHIQUER RAHMAN will get back to you soon.');
+            this.reset();
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Initialize order summary on page load
+        updateOrderSummary();
+    </script>
+</body>
+</html>
